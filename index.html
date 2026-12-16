@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#07110d">
+  <meta name="description" content="OSCA GREΔD AI 3.0 coding assistant">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230c1711' stroke='%2353f59a'/%3E%3Ctext x='32' y='40' text-anchor='middle' fill='%2353f59a' font-family='system-ui' font-size='24' font-weight='800'%3EOG%3C/text%3E%3C/svg%3E">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/style.css">
+  <title>OSCA GREΔD AI 3.0</title>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="logo">OG</div>
+        <div><b>OSCA GREΔD</b><small>AI DEVELOPER 3.0</small></div>
+      </div>
+      <button class="new" id="newChat">＋ New project chat</button>
+      <div class="label">WORKSPACE</div>
+      <button class="nav active" data-mode="Build">⌘　Build software</button>
+      <button class="nav" data-mode="Debug">⌁　Debug code</button>
+      <button class="nav" data-mode="Explain">▤　Explain code</button>
+      <button class="nav" data-mode="Plan">◇　Plan a project</button>
+      <div class="connection"><i></i><span id="connectionText">Checking AI connection…</span></div>
+    </aside>
+    <main class="main">
+      <header class="top">
+        <button id="menu" class="menu" aria-label="Open menu">☰</button>
+        <div><small>CODING WORKSPACE</small><b id="modeTitle">Build software</b></div>
+        <span class="ready">● READY</span>
+      </header>
+      <section class="work">
+        <div id="welcome" class="welcome">
+          <div class="hero">⌘</div>
+          <small class="eyebrow">YOUR SOFTWARE, YOUR WORKSPACE</small>
+          <h1>What are we<br><em>building today?</em></h1>
+          <p>Describe an idea, paste code, or ask for help. Build and debug projects for web, mobile, and desktop.</p>
+          <div class="suggestions">
+            <button data-prompt="Build a responsive portfolio website with a dark theme. Include all files and setup instructions."><b>▧</b><span><strong>Build a website</strong><small>Create a responsive web project</small></span>↗</button>
+            <button data-prompt="Help me plan and scaffold a cross-platform mobile app. Ask essential questions first."><b>▣</b><span><strong>Create an app</strong><small>Plan a mobile app project</small></span>↗</button>
+            <button data-prompt="I will paste code. Review it, find bugs, and show corrected code with explanations."><b>⌁</b><span><strong>Fix my code</strong><small>Debug and improve a project</small></span>↗</button>
+            <button data-prompt="Design a software architecture. Include folder structure and implementation plan."><b>◇</b><span><strong>Plan a project</strong><small>Architecture and milestones</small></span>↗</button>
+          </div>
+        </div>
+        <div id="messages" class="messages" aria-live="polite"></div>
+      </section>
+      <footer class="composerArea">
+        <form id="chatForm" class="composer">
+          <textarea id="prompt" rows="1" placeholder="Tell OSCA what you want to build…" aria-label="Message OSCA"></textarea>
+          <div class="composerFoot">
+            <span>Include your language, platform, and goal for better results.</span>
+            <button id="send" type="submit">Send ↑</button>
+          </div>
+        </form>
+        <div class="disclaimer">AI can make mistakes. Review and test generated code before using it.</div>
+      </footer>
+    </main>
+  </div>
+  <script src="/app.js" defer></script>
+</body>
+</html>

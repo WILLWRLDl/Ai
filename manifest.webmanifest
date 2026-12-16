@@ -1,0 +1,9 @@
+{
+  "name": "OSCA GREΔD AI 3.0",
+  "short_name": "OSCA AI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07100c",
+  "theme_color": "#07110d",
+  "description": "Cross-platform AI coding workspace"
+}
